@@ -9,6 +9,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates für Relay</description>
         <language>de</language>
         <item>
+            <title>0.11.0</title>
+            <pubDate>Fri, 04 Dec 2026 16:26:37 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/li9x/relay-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- You can spot domain rules in the overview more easily by their website icons. Relay looks for a high-resolution icon, caches it on your Mac, and refreshes it when needed after 30 days.
+]]></description>
+            <sparkle:releaseNotesLink xml:lang="de" sparkle:edSignature="pQIgim7bhNZ5FSBTnBZxXIx9MJOPUTlSGVYg+8vTm32YIfC+cse/rQvg1U8wY7cTpKnaz2TgwuPja2TzeH0mCA==" sparkle:length="449">https://github.com/li9x/relay-releases/releases/download/v0.11.0/Relay-0.11.0-AppleSilicon.de.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en" sparkle:edSignature="B+uiCq2lQ3+X2MPQLXpx8lfIFvUPafpB94gl/exgbRtnYf+PhN6bTQgFfIMFfi+sSZcIyQU5HNu7tcWFx53HCA==" sparkle:length="422">https://github.com/li9x/relay-releases/releases/download/v0.11.0/Relay-0.11.0-AppleSilicon.en.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt" sparkle:edSignature="kQlNHiZNqRRcuYc31DCDk3NF7PGml5rIzSFi8WMt+MqpbVilvUvANRElmi/bov5A49GzEK4h5dPeUDCDiKJ2Dw==" sparkle:length="458">https://github.com/li9x/relay-releases/releases/download/v0.11.0/Relay-0.11.0-AppleSilicon.pt.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/li9x/relay-releases/releases/download/v0.11.0/Relay-0.11.0-AppleSilicon.zip" length="4646482" type="application/octet-stream" sparkle:edSignature="41Q2h7h2WKH3xhfUUqOfV2Di5qA8AjLP4EWy9yPywPpz638AmrFAR0+c8IY+/dOWYGntrlE5/0fA1vJw/Z0FBw=="/>
+        </item>
+        <item>
             <title>0.10.2</title>
             <pubDate>Fri, 04 Dec 2026 14:48:49 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/li9x/relay-releases/releases</sparkle:fullReleaseNotesLink>
@@ -39,28 +54,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:releaseNotesLink xml:lang="pt" sparkle:edSignature="JqXCbt5Pe7VkSFcMbegMwCnYySia/nwY7DMe67ZI5Jy7Ut3HY3KeOg5d2trGf4y1MzH3XuVuBJmTg22GnKiaCg==" sparkle:length="420">https://github.com/li9x/relay-releases/releases/download/v0.10.1/Relay-0.10.1-AppleSilicon.pt.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/li9x/relay-releases/releases/download/v0.10.1/Relay-0.10.1-AppleSilicon.zip" length="4588375" type="application/octet-stream" sparkle:edSignature="dBdUWoLiFBMBUi1EN9N+0jVZ7vx/u62pkiB2FlWfYQ6CsriTQeccrz1qREFLnRAhXQSigSkBf+fm0m9n9gI6DQ=="/>
         </item>
-        <item>
-            <title>0.10.0</title>
-            <pubDate>Mon, 05 Oct 2026 22:24:38 +0200</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- You can see duplicate, shadowed and overlapping rules directly in the overview.
-- You can compare related rules together, even when they are far apart in the list. Afterwards, you return to your previous scroll position.
-- You see hints about existing active rules in the link dialog, regardless of the browser you select. You can still create and run a new rule or view the existing rules in the overview.
-- Your first click on an unselected app rule now selects it without immediately opening the app picker. Another click on the name opens the app picker.
-- You now see a hint when a domain entry is invalid. Domain rules require at least one dot and only apply when the entry is valid.
-]]></description>
-            <sparkle:releaseNotesLink xml:lang="de" sparkle:edSignature="RW/XFwylz0Qa0Dxg7j521NJgk6ZWols+K+ClKvN4HQyZFCY5YIl7k+1VmmKetbnX4Ra2thjQVi18MU+aNzgbBg==" sparkle:length="1061">https://github.com/li9x/relay-releases/releases/download/v0.10.0/Relay-0.10.0-AppleSilicon.de.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en" sparkle:edSignature="Upm5L1gqhU1r9HATRhCbUlCzlt4bOLMxwq4/sUYO9/+5PxkJo6WY/UsBMcTqMgLRhClwJ7msppMu3QL6RJofCg==" sparkle:length="927">https://github.com/li9x/relay-releases/releases/download/v0.10.0/Relay-0.10.0-AppleSilicon.en.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="pt" sparkle:edSignature="fERkFyFmMtjO4GWwsLGQ4kDakluFODTE7MlWauvtM5xta7VRoIh+u12BFzon7IylAHAUCGJsuv5jk2+WooRoDg==" sparkle:length="1078">https://github.com/li9x/relay-releases/releases/download/v0.10.0/Relay-0.10.0-AppleSilicon.pt.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/li9x/relay-releases/releases/download/v0.10.0/Relay-0.10.0-AppleSilicon.zip" length="4609183" type="application/octet-stream" sparkle:edSignature="gtyOHfVzqgIU8vqtS0/zZSU9Y77OO9hKFPry1KrmOHYK5pYde4FISRUDImf5tQIuR21KmTrRI2o1P5WJZIiXDw=="/>
-            <sparkle:fullReleaseNotesLink>https://github.com/li9x/relay-releases/releases</sparkle:fullReleaseNotesLink>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: H3lLbjwX1gQIrEFbT0wD8PI4tEa1AjB3MfSQ5Yu+Hg9cmH0vaaghXiV4BFYzcV9SIFEMVvooweMmFle3a2AKCA==
-length: 7041
+edSignature: +/ecGu5xVU7NBUwF3QVnl9anrrvKu6+nY8yuRlhFj0IsPEvq/yQi/lCeDxnlgPggWI8Gch8Uw0gGrtU1lWABAw==
+length: 6534
 -->
