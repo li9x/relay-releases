@@ -9,6 +9,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates für Relay</description>
         <language>de</language>
         <item>
+            <title>0.11.1</title>
+            <pubDate>Fri, 04 Dec 2026 16:44:51 +0100</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/li9x/relay-releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Fixed a bug so you can also see website icons for your domain rules in Statistics.
+- You see website icons with consistently rounded corners in Overview and Statistics.
+]]></description>
+            <sparkle:releaseNotesLink xml:lang="de" sparkle:edSignature="dgb7zQ6/R2mJZ/lCed1pq8S+Y4r5lA7rGaljPgcrQO5TA/yy+Lg9ONYTmmackmhQbUiYeKAi+1BHGzWNCGH1BA==" sparkle:length="442">https://github.com/li9x/relay-releases/releases/download/v0.11.1/Relay-0.11.1-AppleSilicon.de.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en" sparkle:edSignature="LHmira3fYpm/SDDCV0iG/+5XYtZrCcnvT2xpI6ejOUcOzhlHlUJP+ufmqSgd/dJ5BVPW6rOpHfq2nTMcHeXGDg==" sparkle:length="406">https://github.com/li9x/relay-releases/releases/download/v0.11.1/Relay-0.11.1-AppleSilicon.en.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt" sparkle:edSignature="gCOjTcQVK7KYBppzEva6Fy36ZXqItDR7ciq6FyeDqZPOJ8dJ7oOFhqi4WNb3q0+rZfGON9M92/v878YaNpVTBg==" sparkle:length="458">https://github.com/li9x/relay-releases/releases/download/v0.11.1/Relay-0.11.1-AppleSilicon.pt.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/li9x/relay-releases/releases/download/v0.11.1/Relay-0.11.1-AppleSilicon.zip" length="4647585" type="application/octet-stream" sparkle:edSignature="xuy5MK5xYHrlJ6apytbw5LvDIhcvzamhK477WjcYWlc3tGZsgm6BL+AxLp7agDC4OiyKV/CiyBQFGztgaV9+AQ=="/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Fri, 04 Dec 2026 16:26:37 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/li9x/relay-releases/releases</sparkle:fullReleaseNotesLink>
@@ -39,24 +55,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:releaseNotesLink xml:lang="pt" sparkle:edSignature="4/JblBGBoDztL46EM91dEqsD284sX1CylGRQ0Obh0zDpYf62Lcp9XfcV/25x68HNJfxbtT9E+LC5/FXEX0IuDA==" sparkle:length="436">https://github.com/li9x/relay-releases/releases/download/v0.10.2/Relay-0.10.2-AppleSilicon.pt.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/li9x/relay-releases/releases/download/v0.10.2/Relay-0.10.2-AppleSilicon.zip" length="4592789" type="application/octet-stream" sparkle:edSignature="a/HA1bKW4XTvbnBHsrh99lcFpMrG/vWw8QBgHZCxAlCRTOUKt4xVthuUTL9mZv2bO5yM6l6McWvyUL3WCif/Cg=="/>
         </item>
-        <item>
-            <title>0.10.1</title>
-            <pubDate>Thu, 29 Oct 2026 23:02:17 +0100</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/li9x/relay-releases/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Fixed a bug so you can use and dismiss the browser picker in the foreground while your open main window stays in its previous position.
-]]></description>
-            <sparkle:releaseNotesLink xml:lang="de" sparkle:edSignature="82BH2m2Cj/lje2ak/qN8cax+Y51ZpNuC5wjzDc3ThfT99rVKDhOrKoKETCMLi8Wt8gBgonXRG65Lnt5MYC6lCQ==" sparkle:length="412">https://github.com/li9x/relay-releases/releases/download/v0.10.1/Relay-0.10.1-AppleSilicon.de.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en" sparkle:edSignature="tncsLFgAoC3YyLRrhB/kwkyqihhCTeq9jOjOcwdjtKo+ofp5f9Y7L9KAsYPwGd4n576oTsuqXsBogRKe5CCJAg==" sparkle:length="373">https://github.com/li9x/relay-releases/releases/download/v0.10.1/Relay-0.10.1-AppleSilicon.en.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="pt" sparkle:edSignature="JqXCbt5Pe7VkSFcMbegMwCnYySia/nwY7DMe67ZI5Jy7Ut3HY3KeOg5d2trGf4y1MzH3XuVuBJmTg22GnKiaCg==" sparkle:length="420">https://github.com/li9x/relay-releases/releases/download/v0.10.1/Relay-0.10.1-AppleSilicon.pt.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/li9x/relay-releases/releases/download/v0.10.1/Relay-0.10.1-AppleSilicon.zip" length="4588375" type="application/octet-stream" sparkle:edSignature="dBdUWoLiFBMBUi1EN9N+0jVZ7vx/u62pkiB2FlWfYQ6CsriTQeccrz1qREFLnRAhXQSigSkBf+fm0m9n9gI6DQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +/ecGu5xVU7NBUwF3QVnl9anrrvKu6+nY8yuRlhFj0IsPEvq/yQi/lCeDxnlgPggWI8Gch8Uw0gGrtU1lWABAw==
-length: 6534
+edSignature: SEzghgWbiGI5RENdvqU3TxuWbDOgI9jL2CKtGRZXD+Jyo4XTjkSa47fqElwk6vhnxtXifxmLir0oefYxwi9zBQ==
+length: 6567
 -->
